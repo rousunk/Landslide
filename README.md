@@ -54,3 +54,6 @@ Note: the current Arduino sketch works, but the following improvements are ident
 - `pulseIn` has no timeout, so the program can block if no echo is received; a timeout should be added.
 
 These fixes are planned before the next prototype iteration.
+
+
+Note: These improvements are not included in the current sketch yet and must be included in the next iteration.
