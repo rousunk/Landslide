@@ -16,6 +16,7 @@ This project addresses both parts of that problem:
 ## Demo and proof of concept
 
 - **Demo video:** https://drive.google.com/file/d/1w2sMiukQxa-it02ARUrOWudBrJDGxeU7/view?usp=drivesdk
+- **Wokwi crash/eCall simulation:** https://wokwi.com/projects/484455862680172545
 - **Proof of concept (PoC):** https://drive.google.com/file/d/1cp2ul_6XD7z44XYkjrtSfrGhcQr_3ZgD/view?usp=drivesdk
 
 ## How it works
